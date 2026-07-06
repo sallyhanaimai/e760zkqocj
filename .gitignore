@@ -1,0 +1,5 @@
+tokens.txt
+__pycache__/
+.idea/
+.vscode/
+*.pyc
